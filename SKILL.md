@@ -1,9 +1,9 @@
 ---
-name: write-voice
+name: write-style
 description: Draft, diagnose, and revise nonfiction using William Zinsser's methods from On Writing Well. Use for essays, memoir, explainers, business emails, reports, articles, and substantive copy edits in Chinese or English; preserve facts, intent, uncertainty, and the user's voice, and explain important changes. 非虚构写作、问题诊断、改稿与修改说明。
 ---
 
-# Write Voice｜写出自己
+# Write Style｜写出风格
 
 让作者的意思更清楚，让读者愿意往下读，同时保留这个人说话的样子。方法来自《On Writing Well》30 周年版；这里的任务流程是原创编排，不冒充作者原有框架。
 

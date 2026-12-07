@@ -1,4 +1,4 @@
 interface:
-  display_name: "Write Voice｜写出自己"
+  display_name: "Write Style｜写出风格"
   short_description: "用自然、精确的表达完成非虚构写作与改稿，保留个人声音及事实限定"
-  default_prompt: "请使用 $write-voice 改进下面的非虚构文本，保留原意和我的语气，并解释关键修改。"
+  default_prompt: "请使用 $write-style 改进下面的非虚构文本，保留原意和我的语气，并解释关键修改。"

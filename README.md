@@ -1,13 +1,13 @@
-# Write Voice｜写出自己
+# Write Style｜写出风格
 
-2026-12-08 加入 **Write 系列**，调用名由 `zinsser-write` 统一为 `$write-voice`。历史测试记录保留测试时的名称。
+2026-12-08 加入 **Write 系列**，调用名由 `zinsser-write` 统一为 `$write-style`。历史测试记录保留测试时的名称。
 
 ## Write 系列｜写作三件套
 
 | 调用名 | 中文名称 | 侧重点 | 来源书 |
 | --- | --- | --- | --- |
 | [`$write-clear`](https://github.com/janetariachen-netizen/clear-prose-skill) | 写清楚 | 读者理解、句子与篇章结构 | The Sense of Style |
-| [`$write-voice`](https://github.com/janetariachen-netizen/zinsser-write-skill) | 写出自己 | 自然表达、个人声音与非虚构写作 | On Writing Well |
+| [`$write-style`](https://github.com/janetariachen-netizen/zinsser-write-skill) | 写出风格 | 自然表达、个人声音与非虚构写作 | On Writing Well |
 | [`$write-sell`](https://github.com/janetariachen-netizen/copyflow-skill) | 写出说服力 | 广告、销售文案与行动引导 | The Adweek Copywriting Handbook |
 
 可分别调用；处理同一篇稿时，按实际问题选用，不要求三者全部运行。
@@ -18,15 +18,15 @@
 
 ## 安装
 
-Codex 本机安装目录：`~/.codex/skills/write-voice`。
+Codex 本机安装目录：`~/.codex/skills/write-style`。
 
 若该目录尚不存在：
 
 ```bash
-git clone https://github.com/janetariachen-netizen/zinsser-write-skill.git ~/.codex/skills/write-voice
+git clone https://github.com/janetariachen-netizen/zinsser-write-skill.git ~/.codex/skills/write-style
 ```
 
-已有同名目录时先检查其来源和本地修改，不覆盖。若当前会话的技能列表未刷新，在新会话中使用 `$write-voice`；也可直接让助手读取安装目录里的 `SKILL.md`。其他支持 Agent Skills 的工具可按其规则放置同一文件夹。
+已有同名目录时先检查其来源和本地修改，不覆盖。若当前会话的技能列表未刷新，在新会话中使用 `$write-style`；也可直接让助手读取安装目录里的 `SKILL.md`。其他支持 Agent Skills 的工具可按其规则放置同一文件夹。
 
 技能本身不依赖 Python、API key、外部服务或原书文件，没有 scripts。引用核查需自行持有原书；技能提供章号、英文标题、小节及本次抽取的辅助段落号。
 
@@ -35,19 +35,19 @@ git clone https://github.com/janetariachen-netizen/zinsser-write-skill.git ~/.co
 **起草**
 
 ```text
-请用 $write-voice 根据以下材料起草一篇 600 字以内的中文文章。先确定一个清楚的切口，语气自然克制；只用我给的事实，缺失处标明。材料：……
+请用 $write-style 根据以下材料起草一篇 600 字以内的中文文章。先确定一个清楚的切口，语气自然克制；只用我给的事实，缺失处标明。材料：……
 ```
 
 **诊断和改稿**
 
 ```text
-请用 $write-voice 先指出下面原稿最影响阅读的三个问题，再给一版改稿。保留我的原意、事实限定和个人语气，并解释关键修改及对应章节。原稿：……
+请用 $write-style 先指出下面原稿最影响阅读的三个问题，再给一版改稿。保留我的原意、事实限定和个人语气，并解释关键修改及对应章节。原稿：……
 ```
 
 **轻改并核对含义**
 
 ```text
-请用 $write-voice 轻改下面这封英文邮件，让动作和所需回复更清楚。不要改变日期、价格、条件、承诺强度或直接引语；最后列出你保留的限定和仍需我确认的歧义。原稿：……
+请用 $write-style 轻改下面这封英文邮件，让动作和所需回复更清楚。不要改变日期、价格、条件、承诺强度或直接引语；最后列出你保留的限定和仍需我确认的歧义。原稿：……
 ```
 
 ## 结构与依据
